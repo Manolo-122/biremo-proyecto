@@ -1,0 +1,197 @@
+/* propiedad */
+.breadcrumb {
+  max-width: 1100px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  font-size: 0.85rem;
+  color: var(--gris2);
+  text-align: left;
+}
+
+.breadcrumb a { 
+  color: var(--gris2); 
+  text-decoration: none; 
+}
+
+.breadcrumb a:hover { 
+  color: var(--verde2); 
+}
+
+.breadcrumb span { 
+  color: var(--azul); 
+  font-weight: 600; 
+}
+
+/* grid de fotos*/
+.galeria-wrapper {
+  max-width: 1100px;
+  margin: 16px auto 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 8px;
+  height: 340px;
+}
+
+.galeria-main {
+  background: #D1FAE5;
+  border-radius: 8px 0 0 10px;
+  position: relative;
+}
+
+.galeria-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--azul);
+  color: var(--verde);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.galeria-side {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+}
+
+.img-placeholder, .img-placeholder-sub {
+  background: #E5E7EB;
+  color: var(--gris2);
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.img-placeholder-sub:first-child {
+  border-radius: 0 8px 0 0;
+}
+
+.img-placeholder-sub:last-child {
+  border-radius: 0 0 8px 0;
+}
+
+/* grid*/
+.propiedad-container {
+  max-width: 1100px;
+  margin: 30px auto 60px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.propiedad-info {
+  text-align: left;
+}
+
+.propiedad-header h1 {
+  font-size: 1.8rem;
+  color: var(--azul);
+  margin-bottom: 8px;
+}
+
+.propiedad-precio {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--verde2);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.operacion-tag {
+  font-size: 0.8rem;
+  background: var(--azul);
+  color: var(--blanco);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.propiedad-direccion {
+  color: var(--gris2);
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}
+
+/* detalles*/
+.detalles-tecnicos, .descripcion-texto {
+  border-top: 1px solid var(--gris);
+  padding-top: 20px;
+  margin-bottom: 24px;
+}
+
+.detalles-tecnicos h3, .descripcion-texto h3 {
+  font-size: 1.1rem;
+  color: var(--azul);
+  margin-bottom: 14px;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.spec-item {
+  font-size: 0.92rem;
+  color: #4B5563;
+}
+
+.descripcion-texto p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #4B5563;
+}
+
+/* citas*/
+.visita-card {
+  background: var(--blanco);
+  border: 1px solid var(--gris);
+  border-radius: 10px;
+  padding: 24px;
+  position: sticky;
+  top: 84px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.visita-card h3 {
+  font-size: 1.15rem;
+  color: var(--azul);
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.visita-subtitle {
+  font-size: 0.82rem;
+  color: var(--gris2);
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.btn-agendar {
+  width: 100%;
+  background: var(--azul);
+  color: var(--blanco);
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.btn-agendar:hover {
+  background: var(--verde2);
+  color: var(--azul);
+}

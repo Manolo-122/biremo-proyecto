@@ -1,0 +1,199 @@
+/* estilo base BiReMo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --azul:   #1F2A44;
+  --verde:  #1ED760;
+  --verde2: #22C55E;
+  --blanco: #FFFFFF;
+  --gris:   #E5E7EB;
+  --gris2:  #6B7280;
+  --gris3: #F9FAFB;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  background: var(--blanco);
+}
+
+/* barra de navegacion*/
+nav {
+  background: var(--azul);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  color: var(--verde);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: var(--verde);
+}
+
+.nav-btns {
+  display: flex;
+  gap: 16px;
+}
+
+/* Botones */
+.btn-outline {
+  color: var(--blanco);
+  border: 1px solid var(--blanco);
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background: var(--blanco);
+  color: var(--azul);
+}
+
+.btn-primary {
+  background: var(--verde);
+  color: var(--azul);
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: var(--verde2);
+}
+
+/* Pie de pagina*/
+footer {
+  background: var(--azul);
+  color: var(--blanco);
+  padding: 48px 40px 24px;
+  margin-top: auto;
+}
+
+.footer-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer-brand p {
+  color: #9CA3AF;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+footer h4 {
+  color: var(--blanco);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer ul a, footer ul li {
+  color: #9CA3AF;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+footer ul a:hover {
+  color: var(--verde);
+}
+
+.footer-bottom {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #374151;
+  text-align: center;
+  color: #6B7280;
+  font-size: 0.85rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.form-group label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--azul);
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--gris);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  color: #333;
+  outline: none;
+  background-color: var(--blanco);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+
+/* Estilo para los marcadores de posición*/
+.form-group input::placeholder {
+  color: #9CA3AF;
+  font-size: 0.9rem;
+}
+
+/* Responsive básico para elementos comunes */
+@media (max-width: 768px) {
+  nav { padding: 0 20px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+}
